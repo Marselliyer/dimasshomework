@@ -29,8 +29,6 @@ body.overflow {
     overflow: hidden;
 }
 
-
-
 .layout {
     display: -webkit-box;
     display: -ms-flexbox;
@@ -67,7 +65,7 @@ body.overflow {
     justify-content: center;
     -webkit-box-align: center;
     -ms-flex-align: center;
-    align-items: center;
+    align-items: flex-start;
     padding: 150px 60px 80px 60px;
 }
 
@@ -150,8 +148,6 @@ body.overflow {
     gap: 20px;
 }
 
-
-
 .content__list-item  {
     cursor: pointer;
     padding: 12px 18px;
@@ -202,6 +198,7 @@ li a {
 
 .content__block {
     max-width: 1200px;
+    margin-bottom: 30px;
 }
 
 .content__block.hidden {
